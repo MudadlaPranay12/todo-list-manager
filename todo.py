@@ -17,8 +17,9 @@ def show_menu():
     print("\n--- TO-DO LIST MANAGER ---")
     print("1. Add Task")
     print("2. View Tasks")
-    print("3. Delete Task - Option A")
-    print("4. Exit")
+    print("3. Delete Task")
+    print("4. Complete Task")
+    print("5. Exit")
 
 while True:
     show_menu()
