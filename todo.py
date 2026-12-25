@@ -5,6 +5,14 @@ def add_task():
     tasks.append(task)
     print("Task added successfully!")
 
+def view_tasks():
+    print("\n--- YOUR TASKS ---")
+    if not tasks:
+        print("No tasks available!")
+    else:
+        for index, task in enumerate(tasks, start=1):
+            print(f"{index}. {task}")
+
 def show_menu():
     print("\n--- TO-DO LIST MANAGER ---")
     print("1. Add Task")
@@ -19,6 +27,8 @@ while True:
 
     if choice == "1":
         add_task()
+    elif choice == "2":
+        view_tasks()
     elif choice == "5":
         print("Goodbye!")
         break
